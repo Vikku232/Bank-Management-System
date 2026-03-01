@@ -34,3 +34,6 @@ Thumbs.db
 
 # OneDrive
 ~$*
+
+# Ignore Windows reserved device filename
+src/**/Con.java
